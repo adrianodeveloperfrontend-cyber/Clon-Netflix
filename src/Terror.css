@@ -1,0 +1,45 @@
+.terror-container {
+  padding: 2rem;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.terror-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #ffffff;
+  text-shadow: 3px 1px 2px red;
+}
+
+.terror-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1.5rem;
+}
+
+.terror-card {
+  background: #111;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+  text-align: center;
+}
+
+.terror-card:hover {
+  transform: scale(1.05);
+}
+
+.terror-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.terror-card h3 {
+  font-size: 1rem;
+  margin: 0.5rem;
+}
+
+.terror-container {
+  margin-top: 120px;
+}

@@ -1,0 +1,10 @@
+.movie-detail-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 180px;
+  color: white;
+  min-height: 100vh;
+  background: transparent;
+  z-index: 2;
+}

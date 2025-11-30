@@ -1,0 +1,223 @@
+@media (max-width: 800px) {
+  .terror-container h2 {
+    text-align: center;
+    font-size: 1.8rem;
+  }
+
+  .terror-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 10px;
+  }
+
+  .terror-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .terror-card img {
+    width: 100%;
+    max-width: 220px;
+    border-radius: 10px;
+  }
+
+  .terror-card h3 {
+    font-size: 1rem;
+    margin-top: 8px;
+  }
+
+  /*todo el logo*/
+  /* HEADER */
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 0;
+    text-align: center;
+  }
+
+  .net {
+    width: 200px;
+  }
+
+  .sections-movie {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .sections-movie a {
+    font-size: 1rem;
+  }
+
+  .search {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    transform: translateX(30px);
+  }
+
+  .search input {
+    width: 100%;
+    max-width: 400px;
+    font-size: 1rem;
+  }
+
+  .search-results {
+    top: 180px;
+    width: 95%;
+    padding: 15px;
+  }
+
+  .search-title {
+    font-size: 1rem;
+  }
+
+  .results-grid {
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    gap: 10px;
+  }
+
+  .result-img {
+    width: 90px;
+  }
+
+  .result-name {
+    font-size: 0.7rem;
+  }
+
+  .movie-backdrop {
+    height: 50vh;
+  }
+
+  .movie-backdrop-gradient {
+    padding: 25px;
+  }
+
+  .movie-backdrop-gradient h1 {
+    font-size: 2rem;
+  }
+
+  .movie-backdrop-gradient .tagline {
+    font-size: 1rem;
+  }
+
+  .movie-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+  }
+
+  .movie-poster {
+    width: 200px;
+  }
+
+  .movie-info {
+    max-width: 90%;
+    text-align: center;
+  }
+
+  .overview {
+    font-size: 0.95rem;
+  }
+
+  .back-btn {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+  .movie-card {
+    width: 140px !important;
+  }
+
+  .overlay {
+    background: rgba(0, 0, 0, 0.6);
+  }
+
+  .scroll-btn {
+    display: none;
+  }
+
+  h2 {
+    font-size: 1.4rem !important;
+  }
+  .header {
+    padding: 12px 20px;
+    gap: 15px;
+  }
+
+  .net {
+    width: 200px;
+  }
+
+  /* Menú más compacto */
+  .sections-movie {
+    gap: 18px;
+  }
+
+  .sections-movie a {
+    font-size: 0.9rem;
+  }
+
+  /* Buscador adaptado */
+  .search {
+    padding: 8px 12px;
+  }
+
+  .search input {
+    width: 120px;
+    font-size: 0.9rem;
+  }
+
+  /* Resultados responsivos */
+  .search-results {
+    width: 90%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .results-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .position-relative {
+    transform: translateY(200px);
+  }
+  .comedia-grid {
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  }
+
+  .comedia-container h2 {
+    font-size: 28px;
+  }
+
+  .comedia-container {
+    transform: translateY(220px);
+  }
+
+  .familiares-grid {
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  }
+
+  .familiares-container {
+    transform: translateY(220px);
+  }
+
+  .familiares-container h2 {
+    font-size: 28px;
+  }
+  .animados-grid {
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  }
+
+  .animados-container h2 {
+    font-size: 28px;
+  }
+
+  .animados-container {
+    transform: translateY(220px);
+  }
+}

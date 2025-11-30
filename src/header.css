@@ -1,0 +1,102 @@
+body {
+  top: 0;
+  margin: 0;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  background-color: black;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.header:hover {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.net {
+  height: 80px;
+  cursor: pointer;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  margin-right: 80px;
+  color: white;
+}
+
+.search .content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.search label {
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+.search input[type="search"] {
+  background: #111;
+  border: 1px solid #333;
+  outline: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 6px;
+  width: 280px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.search input[type="search"]:focus {
+  border-color: #e50914;
+  background-color: #000;
+}
+
+.bi-search {
+  font-size: 20px;
+  margin-left: 10px;
+  margin-right: 10px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.bi-search:hover {
+  color: #e50914;
+}
+
+.sections-movie {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.sections-movie a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 1.2rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.sections-movie a:hover {
+  background-color: #e50914;
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.7);
+}
