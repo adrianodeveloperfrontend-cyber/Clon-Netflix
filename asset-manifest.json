@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Clon-Netflix/static/css/main.33b0f74e.css",
+    "main.js": "/Clon-Netflix/static/js/main.4e2f0431.js",
+    "static/media/intro.mp4": "/Clon-Netflix/static/media/intro.a25d53d11f257620e817.mp4",
+    "index.html": "/Clon-Netflix/index.html",
+    "main.33b0f74e.css.map": "/Clon-Netflix/static/css/main.33b0f74e.css.map",
+    "main.4e2f0431.js.map": "/Clon-Netflix/static/js/main.4e2f0431.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.33b0f74e.css",
+    "static/js/main.4e2f0431.js"
+  ]
+}
